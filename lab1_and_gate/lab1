@@ -1,6 +1,0 @@
-lab-user@edtech-lab:~$ mkdir project
-lab-user@edtech-lab:~$ cd project
-lab-user@edtech-lab:~/project$ mkdir lab1_and_gate
-lab-user@edtech-lab:~/project$ cd lab1_and_gate
-lab-user@edtech-lab:~/project/lab1_and_gate$ mkdir and_gate
-lab-user@edtech-lab:~/project/lab1_and_gate$ 
